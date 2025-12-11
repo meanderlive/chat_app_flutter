@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164480624158",
+    "project_id": "new-chat-app-66322",
+    "storage_bucket": "new-chat-app-66322.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164480624158:android:6199e397b5a6041ca1f00f",
+        "android_client_info": {
+          "package_name": "com.example.newchatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsr9692AtF-xQSAhtYkYRSeCDeuEpfinM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
